@@ -1,7 +1,7 @@
 {
   "expo": {
     "name": "Laskin",
-    "slug": "Laskin",
+    "slug": "laskin",
     "version": "1.0.0",
     "orientation": "portrait",
     "icon": "./assets/icon.png",
@@ -24,6 +24,12 @@
     },
     "web": {
       "favicon": "./assets/favicon.png"
-    }
+    },
+    "extra": {
+      "eas": {
+        "projectId": "d8160189-71cd-4720-b077-c179a5df9e7e"
+      }
+    },
+    "owner": "snadi"
   }
 }
